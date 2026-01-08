@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- Bootstrap CSS -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
     <!-- Google Font -->
@@ -68,7 +69,7 @@
                     <p><span class="fw-bold">Moonglass</span> hadir untuk membantu anda menemukan eyewear terbaik yang mendukung penampilan stylish, dengan kualitas premium dan desain modern.</p>
 
                     <button class="button-lg-primary">Temukan Eyewear</button>
-                    <a href="#">
+                    <a href="#search">
                         <img src="assets/icon/btn-arrow.png" alt="">
                     </a>
                 </div>
@@ -134,22 +135,25 @@
 
                 <div class="col-10 mx-auto">
                     <div class="input-group input-cari mb-3 mt-5">
+
                         <!-- Dropdown Jenis Produk-->
-                        <button class="button-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Jenis Produk</button>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Sunglasses</a></li>
-                            <li><a class="dropdown-item" href="#">Eyeglasses</a></li>
+                        <button class="button-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btnJenis">Jenis Produk</button>
+                        <ul class="dropdown-menu" id="jenisProduk">
+                            <li><a class="dropdown-item" data-value="">Semua Produk</a></li>
+                            <li><a class="dropdown-item" data-value="sunglasses">Sunglasses</a></li>
+                            <li><a class="dropdown-item" data-value="eyeglasses">Eyeglasses</a></li>
                         </ul>
 
                         <!-- Dropdown Range Harga -->
-                        <button class="button-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Range Harga</button>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#"> < 300K</a></li>
-                                <li><a class="dropdown-item" href="#">300K – 700K</a></li>
-                                <li><a class="dropdown-item" href="#">> 700K</a></li>
+                        <button class="button-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btnHarga">Range Harga</button>
+                            <ul class="dropdown-menu" id="rangeHarga">
+                            <li><a class="dropdown-item" data-value="">Semua Harga</a></li>
+                            <li><a class="dropdown-item" data-value="0-500000">Di bawah 500K</a></li>
+                            <li><a class="dropdown-item" data-value="500000-700000">500K - 700K</a></li>
+                            <li><a class="dropdown-item" data-value="700000-9999999">Di atas 700K</a></li>
                             </ul>
-                        <input type="text" class="form-control" aria-label="Text input with dropdown button" placeholder="cari berdasarkan tipe, warna">
-                        <button class="button-primary" type="button" id="button-addon2">Cari</button>
+                        <input type="text" class="form-control" aria-label="Text input with dropdown button" id="keywordSearch" placeholder="Cari berdasarkan nama, jenis, atau warna">
+                        <button class="button-primary" type="button" id="btnCari">Cari</button>
                     </div>
                 </div>
             </div>
@@ -166,7 +170,7 @@
                 </div>
 
                 <div class="row">
-                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center">
+                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center product-card" data-jenis="sunglasses" data-harga="1056000" data-warna="hitam hijau">
                         <div class="card p-2" style="width: 22rem;">
                             <div class="img-wrapper">
                                 <img src="assets/produk/produk.png" alt="">
@@ -178,7 +182,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center">
+                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center product-card" data-jenis="sunglasses" data-harga="950000" data-warna="coklat vintage">
                         <div class="card p-2" style="width: 22rem;">
                             <div class="img-wrapper">
                                 <img src="assets/produk/vogue-eyewear.png" alt="">
@@ -191,7 +195,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center">
+                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center product-card" data-jenis="eyeglasses" data-harga="500000" data-warna="coklat">
                         <div class="card p-2" style="width: 22rem;">
                             <div class="img-wrapper">
                                 <img src="assets/produk/cat-eye.png" alt="">
@@ -203,7 +207,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center">
+                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center product-card" data-jenis="sunglasses" data-harga="1356000" data-warna="hitam emas">
                         <div class="card p-2" style="width: 22rem;">
                             <div class="img-wrapper">
                                 <img src="assets/produk/vintage.png" alt="">
@@ -215,24 +219,24 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center">
+                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center product-card" data-jenis="eyeglasses" data-harga="275000" data-warna="hitam">
                         <div class="card p-2" style="width: 22rem;">
                             <div class="img-wrapper">
                                 <img src="assets/produk/korean-style.png" alt="">
                             </div>
                             <div class="card-body text-center">
                                 <h4 class="mt-2">KOREAN STYLE</h4>
-                                <p class="mb-4">Rp875.000</p>
+                                <p class="mb-4">Rp275.000</p>
                             </div>
                         </div>
                     </div>
 
-                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center">
+                    <div class="col-lg-4 col-md-6 mb-4 d-flex justify-content-evenly text-center product-card" data-jenis="sunglasses" data-harga="656000" data-warna="hitam">
                         <div class="card p-2" style="width: 22rem;">
                             <img src="assets/produk/Ivy.png" alt="">
                             <div class="card-body text-center">
                                 <h4 class="mt-2">IVY</h4>
-                                <p class="mb-4">Rp1.256.000</p>
+                                <p class="mb-4">Rp656.000</p>
                             </div>
                         </div>
                     </div>
@@ -272,9 +276,9 @@
                         </div>
 
                         <h6>Social Media</h6>
-                            <a href="#" class="me-3"><img src="assets/icon/Facebook.png" alt=""></a>
-                            <a href="#" class="me-3"><img src="assets/icon/Twitter.png" alt=""></a>
-                            <a href="#" class="me-3"><img src="assets/icon/Instagram.png" alt=""></a>
+                            <a href="#" class="me-lg-3 me-1"><img src="assets/icon/Facebook.png" alt=""></a>
+                            <a href="#" class="me-lg-3 me-1"><img src="assets/icon/Twitter.png" alt=""></a>
+                            <a href="#" class="me-lg-3 me-1"><img src="assets/icon/Instagram.png" alt=""></a>
                             <a href="#" class="linkmoonglass">Moonglass</a>
                     </div>
                     <div class="col-md-6">
@@ -301,15 +305,40 @@
         </div>
     </section>
 
+    <!-- Modal Success -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center p-4">
+        <div class="modal-body">
+
+            <!-- Icon checklist -->
+            <div class="mb-3">
+            <i class="bi bi-check-circle-fill text-success" style="font-size: 64px;"></i>
+            </div>
+
+            <h4 class="mb-2">Berhasil!</h4>
+            <p class="mb-4">Pertanyaan berhasil dikirim</p>
+
+            <button type="button" class="button-primary px-4" data-bs-dismiss="modal">
+            OK
+            </button>
+
+        </div>
+        </div>
+    </div>
+    </div>
+
+
+
     <footer class="d-flex align-items-center position-relative">
         <div class="container-fluid">
             <div class="container">
                 <div class="row">
-                    <div class="col-md-7 d-flex align-items-center">
+                    <div class="col-md-7 d-flex align-items-center justify-content-lg-start justify-content-center">
                         <img src="assets/icon/moon-logo2.png" alt="">
                         <a href="#" class="ms-3">Moonglass</a>
                     </div>
-                    <div class="col-md-5 d-flex justify-content-evenly">
+                    <div class="col-md-5 d-flex justify-content-evenly justify-content-center">
                         <a href="#hero">Beranda</a>
                         <a href="#layanan">Layanan</a>
                         <a href="#galeri">Galeri</a>
@@ -318,7 +347,7 @@
                 </div>
                 <div class="row position-absolute copyright start-50 translate-middle">
                     <div class="col-12">
-                        <p>Copyright by Nura Khofifah Company</p>
+                        <p class="text-center">Copyright by Nura Khofifah Company</p>
                     </div>
                 </div>
             </div>

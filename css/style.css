@@ -16,8 +16,13 @@
   font-style: normal;
 } */
 
+
 :root{
     --pr-color : #1D546D;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -204,7 +209,7 @@ h2 {
     height: 100vh;
     background-repeat: no-repeat;
     background-size: cover;
-     background-position: center bottom;
+    background-position: center bottom;
     padding-top: 120px;
 }
 
@@ -237,6 +242,13 @@ h2 {
     border: none;
 }
 
+.input-cari input.form-control {
+    height: 65px !important;
+    padding: 0 14px !important;
+    font-size: 16px;
+}
+
+
 .input-cari .button-secondary {
     width: 200px;
     height: 65px;
@@ -257,6 +269,8 @@ h2 {
     font-weight: 500;
     border-radius: 0 10px 0 10px;
 }
+
+
 
 /* Galeri Section */
 .card {
@@ -398,6 +412,22 @@ h2 {
     line-height: 36px;
     color: #fff;
 }
+
+#successMessage {
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.modal .button-primary {
+    background-color: var(--pr-color);
+    min-width: 200px;
+    padding: 12px 0;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+
+/* Footer Section */
 
 footer {
     width: 100%;

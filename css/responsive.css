@@ -2,10 +2,43 @@
     .input-cari .button-secondary {
         width: 120px;
         font-size: 14px;
+        border-radius: 0;
+    }
+
+    .input-cari .button-primary {
+        font-size: 24px;
+        border-radius: 0 0 10px 10px !important;
     }
     
     #galeri {
         margin-top: 100px;
+    }
+
+    #contact h3 {
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .card-contact {
+    width: 100%;
+    height: auto;
+    padding: 52px 48px;
+    margin-top: 42px;
+    }
+
+    .card-contact h2 {
+        font-size: 32px;
+        line-height: 42px;
+        margin-bottom: 21px;
+    }
+    .button-primary {
+        display: block;
+        width:  100%;
+    }
+
+    .button-secondary {
+        display: block;
+        width:  100%;
     }
 }
 
@@ -51,7 +84,8 @@
         height: 60px;
         width: 30%;
         font-size: 20px;
-        border-radius: 0 0 10px 0;
+        /* border-radius: 0 0 10px 0; */
+        border-radius: 0;
     }
 
     .input-cari .form-control {
